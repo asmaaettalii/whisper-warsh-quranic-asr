@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-obsidian: #020617;
+  --color-emerald-deep: #064e3b;
+  --color-gold: #fbbf24;
+  --color-emerald-light: #10b981;
+
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--color-obsidian);
+  color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar - "Rigorous" style */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(251, 191, 36, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}
+
+/* Glassmorphism Layers */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+.glass-accent {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(6, 78, 59, 0.4));
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+/* Typography */
+.font-quran {
+  font-family: 'Amiri', serif;
+}
+
+/* Gold Text Gradient */
+.text-gold-gradient {
+  background: linear-gradient(to right, #fbbf24, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Animations */
+@keyframes glow {
+
+  0%,
+  100% {
+    filter: drop-shadow(0 0 5px rgba(251, 191, 36, 0.2));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 15px rgba(251, 191, 36, 0.5));
+  }
+}
+
+.animate-glow {
+  animation: glow 3s infinite;
+}
+
+/* Canvas Styles */
+.visualizer-canvas {
+  width: 100%;
+  height: 80px;
+  filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.3));
+}

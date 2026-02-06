@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+dist/
+build/
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+temp_audio*
+
+# Machine Learning Models (Too large for GitHub)
+# It is recommended to download models separately or use Git LFS
+model/
+*.safetensors
+*.bin
+*.h5
+
+# OS/IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
